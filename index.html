@@ -1,0 +1,17 @@
+<!-- This code is an HTML file for a simple web interface to upload images for fish classification.
+The form submits the image to the '/predict' endpoint of the Flask app.  
+It includes a form for file upload and a submit button to send the image to the Flask app for prediction. -->    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fish Classifier</title>
+</head>
+<body>
+    <h2>Upload a Fish Image</h2>
+    <form action="http://127.0.0.1:5000/predict" method="post" enctype="multipart/form-data">
+        <input type="file" name="image" accept="image/*" required>
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html>
